@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Iron Beast Forged IB Weight-Plate Monogram">
+  <rect width="128" height="128" rx="16" fill="#121316"/>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M36 8H92L120 36V92L92 120H36L8 92V36L36 8ZM41 18L18 41V87L41 110H87L110 87V41L87 18H41Z" fill="#e8e6e1"/>
+  <path d="M5 56H18V72H5V56Z" fill="#c5a46d"/>
+  <path d="M110 56H123V72H110V56Z" fill="#c5a46d"/>
+  <path d="M36 13H46V16H36V13ZM82 13H92V16H82V13ZM36 112H46V115H36V112ZM82 112H92V115H82V112Z" fill="#71717a"/>
+  <path d="M29 30H47V39H43V89H47V98H29V89H33V39H29V30Z" fill="#e8e6e1"/>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M54 30H89L97 38V54L89 61H54V30ZM65 39V52H84L87 49V42L84 39H65Z" fill="#e8e6e1"/>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M54 67H91L99 75V90L91 98H54V67ZM65 76V89H86L89 86V79L86 76H65Z" fill="#e8e6e1"/>
+  <path d="M54 62.2H88L91 64L88 65.8H54V62.2Z" fill="#c5a46d"/>
+</svg>
